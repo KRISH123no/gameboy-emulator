@@ -1,6 +1,6 @@
-# gameboy
+# gameboy-emulator
 
-[![CI](https://github.com/KRISH123no/gameboy/actions/workflows/ci.yml/badge.svg)](https://github.com/KRISH123no/gameboy/actions/workflows/ci.yml)
+[![CI](https://github.com/KRISH123no/gameboy-emulator/actions/workflows/ci.yml/badge.svg)](https://github.com/KRISH123no/gameboy-emulator/actions/workflows/ci.yml)
 
 **A Game Boy, in Python, from nothing.** A cycle-counted CPU, a scanline graphics chip, cartridge
 bank switching, a launcher, a disassembler and a stepping debugger. No runtime dependencies —
