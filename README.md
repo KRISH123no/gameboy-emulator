@@ -138,7 +138,7 @@ driven by exactly this count, and a wrong number tears the screen.
 ## What the tests check
 
 ```bash
-pytest          # 658 tests, under fifteen seconds
+pytest          # 659 tests, under fifteen seconds
 ruff check .
 ```
 
